@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  text-align: center;
+  font-family: 'Nunito', sans-serif;
+  color: #E0E0E0;
+  background-color: #1a1a1a;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 660px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+h1, h2, h3 {
+  font-family: 'Nunito', sans-serif;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border-bottom: 2px solid #444;
+  padding-bottom: 10px;
+}
+
+h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #CCCCCC;
+  margin-bottom: 8px;
+}
+
+p {
+  color: #AAAAAA;
+  margin-bottom: 12px;
+}
+
+.profile-card {
+  background: #242424;
+  padding: 36px 30px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  width: 100%;
+  margin: 0 auto 20px;
+}
+
+.section-card {
+  background: #242424;
+  padding: 28px 30px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  width: 100%;
+  margin: 0 auto 20px;
+  text-align: left;
+}
+
+.subsection {
+  border-top: 1px solid #333;
+  padding: 14px 0;
+}
+
+.subsection:last-child {
+  padding-bottom: 0;
+}
+
+img.profile {
+  border-radius: 50%;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border: 3px solid #444;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 22px;
+  border-radius: 6px;
+  border: 1.5px solid #555;
+  background-color: #2e2e2e;
+  color: #E0E0E0;
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #FFFFFF;
+  border-color: #FFFFFF;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+a {
+  color: #BBBBBB;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #FFFFFF;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 10px;
+}
+
+ul li a img {
+  filter: grayscale(30%) brightness(0.85);
+  transition: filter 0.2s ease, transform 0.2s ease;
+  border-radius: 8px;
+}
+
+ul li a:hover img {
+  filter: grayscale(0%) brightness(1.1);
+  transform: scale(1.1);
+}
+
+@media (max-width: 540px) {
+  h1 { font-size: 24px; }
+  h2 { font-size: 17px; }
+  h3 { font-size: 15px; }
+
+  .profile-card, .section-card {
+    padding: 22px 18px;
+  }
+
+  img.profile {
+    width: 130px;
+    height: 130px;
+  }
+}
